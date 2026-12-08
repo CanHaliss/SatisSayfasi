@@ -1,0 +1,30 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build sonuçları
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio geçici dosyaları
+*.cache
+*.pdb
+*.log
+
+# Test sonuçları
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Veritabanı dosyaları
+*.mdf
+*.ldf
+
+# Yedek dosyaları
+*.bak
+*.old
