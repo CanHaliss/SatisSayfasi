@@ -1,0 +1,11 @@
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\bin\Debug\SatisSayfasi.exe.config
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\bin\Debug\SatisSayfasi.exe
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\bin\Debug\SatisSayfasi.pdb
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\obj\Debug\SatisSayfasi.csproj.AssemblyReference.cache
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\obj\Debug\SatisSayfasi.FrmSatis.resources
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\obj\Debug\SatisSayfasi.Properties.Resources.resources
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\obj\Debug\SatisSayfasi.csproj.GenerateResource.cache
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\obj\Debug\SatisSayfasi.csproj.CoreCompileInputs.cache
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\obj\Debug\SatisSayfasi.exe
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\obj\Debug\SatisSayfasi.pdb
+C:\Users\m.halis\Desktop\SatisSayfasi\SatisSayfasi\SatisSayfasi\obj\Debug\SatisSayfasi.FrmSatisGecmisi.resources
